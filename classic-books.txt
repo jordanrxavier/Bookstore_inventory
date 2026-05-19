@@ -1,0 +1,102 @@
+ISBN,Title,Author,Year,Price,Quantity
+9780486280735,Pride and Prejudice,Jane Austen,1813,9.99,25
+9780486272624,Frankenstein,Mary Shelley,1818,8.95,18
+9780486278564,Moby-Dick,Herman Melville,1851,12.99,15
+9780486280049,Alice's Adventures in Wonderland,Lewis Carroll,1865,7.95,30
+9780486268832,Crime and Punishment,Fyodor Dostoevsky,1866,14.99,12
+9780486447894,War and Peace,Leo Tolstoy,1869,16.95,10
+9780486282111,The Adventures of Tom Sawyer,Mark Twain,1876,8.99,22
+9780486272600,Anna Karenina,Leo Tolstoy,1877,13.95,14
+9780486272631,The Brothers Karamazov,Fyodor Dostoevsky,1880,15.99,8
+9780486282128,The Adventures of Huckleberry Finn,Mark Twain,1884,9.95,20
+9780486277710,The Strange Case of Dr. Jekyll and Mr. Hyde,Robert Louis Stevenson,1886,6.99,27
+9780486278052,The Picture of Dorian Gray,Oscar Wilde,1890,8.95,23
+9780486448181,The Adventures of Sherlock Holmes,Arthur Conan Doyle,1892,11.99,32
+9780486291588,The Time Machine,H.G. Wells,1895,7.95,19
+9780486415862,Dracula,Bram Stoker,1897,10.99,24
+9780486277581,Heart of Darkness,Joseph Conrad,1899,6.95,16
+9780486430650,The Hound of the Baskervilles,Arthur Conan Doyle,1902,9.99,18
+9780486279073,The Call of the Wild,Jack London,1903,7.95,21
+9780486275570,The Scarlet Pimpernel,Baroness Orczy,1905,8.99,13
+9780486434252,White Fang,Jack London,1906,8.95,15
+9780486444466,The Secret Garden,Frances Hodgson Burnett,1911,7.95,26
+9780486430735,Tarzan of the Apes,Edgar Rice Burroughs,1912,9.99,17
+9780486402343,The Metamorphosis,Franz Kafka,1915,6.95,20
+9780486474494,A Princess of Mars,Edgar Rice Burroughs,1917,8.95,14
+9780486474722,The Gods of Mars,Edgar Rice Burroughs,1918,8.95,11
+9780486293452,The Warlord of Mars,Edgar Rice Burroughs,1919,8.95,9
+9780486475125,This Side of Paradise,F. Scott Fitzgerald,1920,10.99,12
+9780486275570,The Age of Innocence,Edith Wharton,1920,9.95,13
+9780486825356,The Mysterious Affair at Styles,Agatha Christie,1920,8.99,28
+9780486294657,Thuvia Maid of Mars,Edgar Rice Burroughs,1920,8.95,8
+9780486406587,The Chessmen of Mars,Edgar Rice Burroughs,1922,8.95,7
+9780486276065,Ulysses,James Joyce,1922,14.99,10
+9780486298723,The Waste Land,T.S. Eliot,1922,6.95,15
+9780486403883,The Prophet,Kahlil Gibran,1923,7.95,24
+9780486274628,The Great Gatsby,F. Scott Fitzgerald,1925,11.99,30
+9780486295050,The Trial,Franz Kafka,1925,9.95,16
+9780486298723,Mrs. Dalloway,Virginia Woolf,1925,9.99,14
+9780486290093,The Master Mind of Mars,Edgar Rice Burroughs,1927,8.95,6
+9780486312420,To The Lighthouse,Virginia Woolf,1927,10.99,12
+9780486477105,Lady Chatterley's Lover,D.H. Lawrence,1928,11.99,9
+9780486275686,All Quiet on the Western Front,Erich Maria Remarque,1929,10.95,17
+9780486298488,A Farewell to Arms,Ernest Hemingway,1929,11.99,15
+9780486477396,The Sound and the Fury,William Faulkner,1929,12.95,11
+9780486298716,As I Lay Dying,William Faulkner,1930,12.95,9
+9780486802555,The Maltese Falcon,Dashiell Hammett,1930,9.99,18
+9780486360536,Brave New World,Aldous Huxley,1932,11.99,25
+9780486290086,A Fighting Man of Mars,Edgar Rice Burroughs,1931,8.95,5
+9780486290109,Swords of Mars,Edgar Rice Burroughs,1935,8.95,5
+9780486290017,Synthetic Men of Mars,Edgar Rice Burroughs,1940,8.95,4
+9780486290079,Llana of Gathol,Edgar Rice Burroughs,1948,8.95,4
+9780486290505,John Carter of Mars,Edgar Rice Burroughs,1964,8.95,6
+9780486280995,The Winter's Tale,William Shakespeare,1623,7.99,15
+9780486277826,Hamlet,William Shakespeare,1603,7.99,28
+9780486277833,Romeo and Juliet,William Shakespeare,1597,7.99,30
+9780486277666,Macbeth,William Shakespeare,1606,7.99,25
+9780486278045,Othello,William Shakespeare,1603,7.99,20
+9780486282739,A Midsummer Night's Dream,William Shakespeare,1596,7.99,22
+9780486415527,Twelfth Night,William Shakespeare,1602,7.99,18
+9780486434856,The Merchant of Venice,William Shakespeare,1600,7.99,16
+9780486275532,Julius Caesar,William Shakespeare,1599,7.99,19
+9780486788538,King Lear,William Shakespeare,1606,7.99,17
+9780486431794,The Tempest,William Shakespeare,1611,7.99,14
+9780486277840,Much Ado About Nothing,William Shakespeare,1599,7.99,15
+9780486408789,The Taming of the Shrew,William Shakespeare,1593,7.99,13
+9780486277772,Don Quixote,Miguel de Cervantes,1605,13.99,18
+9780486272655,Faust,Johann Wolfgang von Goethe,1808,10.99,12
+9780486444459,Narrative of the Life of Frederick Douglass,Frederick Douglass,1845,7.95,20
+9780486268740,Common Sense,Thomas Paine,1776,6.95,25
+9780486296378,Candide,Voltaire,1759,7.99,19
+9780486294985,Meditations,Marcus Aurelius,180,8.95,22
+9780486295067,Walden,Henry David Thoreau,1854,8.99,24
+9780486841158,The Republic,Plato,-380,9.95,20
+9780486455172,The Art of War,Sun Tzu,-500,7.99,32
+9780486275594,Siddhartha,Hermann Hesse,1922,8.95,18
+9780486295289,Beyond Good and Evil,Friedrich Nietzsche,1886,9.99,14
+9780486295074,Leviathan,Thomas Hobbes,1651,10.95,11
+9780486455776,The Communist Manifesto,Karl Marx and Friedrich Engels,1848,6.99,22
+9780486434849,Thus Spoke Zarathustra,Friedrich Nietzsche,1883,12.99,10
+9780486434740,The Prince,Niccolò Machiavelli,1532,7.95,27
+9780486277611,Gulliver's Travels,Jonathan Swift,1726,9.99,21
+9780486292646,Robinson Crusoe,Daniel Defoe,1719,9.95,19
+9780486448792,The Count of Monte Cristo,Alexandre Dumas,1844,14.99,15
+9780486456797,The Three Musketeers,Alexandre Dumas,1844,12.99,18
+9780486455677,Jane Eyre,Charlotte Brontë,1847,10.99,23
+9780486292561,Wuthering Heights,Emily Brontë,1847,9.99,21
+9780486280735,Little Women,Louisa May Alcott,1868,10.99,26
+9780486287321,Uncle Tom's Cabin,Harriet Beecher Stowe,1852,11.99,14
+9780486451761,Les Misérables,Victor Hugo,1862,15.99,12
+9780486255801,The Iliad,Homer,-800,11.99,17
+9780486408710,The Odyssey,Homer,-800,11.99,18
+9780486275440,The Divine Comedy,Dante Alighieri,1320,14.99,13
+9780486432142,Paradise Lost,John Milton,1667,10.99,11
+9780486272631,Oliver Twist,Charles Dickens,1838,9.99,20
+9780486277543,A Tale of Two Cities,Charles Dickens,1859,10.99,22
+9780486268849,Great Expectations,Charles Dickens,1861,10.99,19
+9780486286683,A Christmas Carol,Charles Dickens,1843,7.99,30
+9780486296774,David Copperfield,Charles Dickens,1850,11.99,16
+9780486287598,The Scarlet Letter,Nathaniel Hawthorne,1850,8.99,21
+9780486276263,Treasure Island,Robert Louis Stevenson,1883,8.95,25
+9780486276515,Twenty Thousand Leagues Under the Sea,Jules Verne,1870,10.99,19
+9780486406501,Around the World in Eighty Days,Jules Verne,1873,9.99,17
